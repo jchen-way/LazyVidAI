@@ -1,0 +1,5 @@
+streamlit
+transformers
+openai-whisper
+torch
+torchaudio
